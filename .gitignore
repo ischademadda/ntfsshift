@@ -1,0 +1,5 @@
+.build/
+ntfsshift-backup-*/
+ntfsshift-state-*.json
+*.img
+.DS_Store
